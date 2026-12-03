@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.4.21"
+"2.5.0"
 agp = "9.5.3"
 androidPdfViewer = "3.2.0-beta06"
 appintro = "v5.1.0"
